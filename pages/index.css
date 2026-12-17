@@ -95,23 +95,21 @@ h3 {
   width: 646px;
   height: 568px;
 }
-.header__paragraph-hours {
+.header__footer {
   position: absolute;
   bottom: 40px;
   left: 80px;
+  right: 80px;
+}
+.header__paragraph {
   line-height: 22px;
   margin: 0;
-  padding: 0;
   color: #6f6f6f;
 }
 .header__paragraph-location {
   position: absolute;
-  bottom: 40px;
-  right: 80px;
-  line-height: 22px;
-  margin: 0;
-  padding: 0;
-  color: #6f6f6f;
+  bottom: 0;
+  right: 0;
 }
 .recipes {
   width: 100%;
