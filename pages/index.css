@@ -38,7 +38,7 @@ h3 {
   top: 30px;
   left: 30px;
 }
-.nav__list {
+.nav__links {
   display: flex;
   list-style-type: none;
   margin: 0;
