@@ -118,7 +118,62 @@
             </div>
           </div>
         </section>
-        <section class="reservation" id="reservation"></section>
+        <section class="reservation" id="reservation">
+          <h3 class="reservation__title">Reservar uma mesa</h3>
+          <form class="reservation__form form" action="#" method="POST">
+            <div class="form__fieldset">
+              <label class="form__label" for="name">Nome: *</label>
+              <input
+                required
+                class="form__input"
+                type="text"
+                id="name"
+                placeholder="Nome"
+              />
+              <label class="form__label" for="guests"
+                >Número de convidados: *</label
+              >
+              <input
+                required
+                class="form__input"
+                type="number"
+                id="guests"
+                min="1"
+                max="8"
+                placeholder="1-8"
+              />
+              <label class="form__label" for="date">Data e hora: *</label>
+              <input
+                required
+                class="form__input"
+                type="datetime-local"
+                id="date"
+              />
+              <label class="form__label" for="email">Seu e-mail: *</label>
+              <input
+                required
+                class="form__input"
+                type="email"
+                id="email"
+                placeholder="email@email.com"
+              />
+            </div>
+            <button class="form__button" type="submit">
+              Reservar uma mesa
+            </button>
+            <div class="form__checkbox-group">
+              <input
+                class="form__checkbox"
+                type="checkbox"
+                id="terms"
+                required
+              />
+              <label class="form__label" for="terms">
+                Eu concordo com os termos de uso
+              </label>
+            </div>
+          </form>
+        </section>
       </main>
       <footer class="footer"></footer>
     </div>
