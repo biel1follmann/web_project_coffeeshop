@@ -1,0 +1,60 @@
+.recipes {
+  width: 100%;
+  height: 100vh;
+  min-height: 720px;
+  background-color: #0a2850;
+  position: relative;
+  background-image: url("../images/background_recipes.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.recipes__title {
+  max-width: 580px;
+  font-family: "Inter";
+  font-weight: 500;
+  font-size: 44px;
+  line-height: 52px;
+  color: white;
+  margin: 0;
+  position: absolute;
+  top: 100px;
+  left: 80px;
+}
+.recipes__subtitle {
+  font-family: "Noto Serif";
+  font-size: 20px;
+  line-height: 30px;
+  color: white;
+  margin: 0;
+  position: absolute;
+  top: 180px;
+  left: 80px;
+}
+.recipes__videos {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  width: 100%;
+  position: absolute;
+  top: 350px;
+  left: 0;
+}
+.recipes__video-caption {
+  display: flex;
+  justify-content: space-between;
+  margin: 16px 0 0;
+  font-family: "Inter", Arial, sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 30px;
+  color: white;
+}
+.recipes__video-item {
+  width: 480px;
+}
+.recipes__iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
